@@ -6,7 +6,7 @@ Format your response in markdown.
 `;
 
 const ai = new GoogleGenAI({
-  apiKey: import.meta.env.VITE_GEMINI_API_KEY,
+  apiKey: import.meta.env.GEMINI_API_KEY,
 });
 
 export async function getProjectFromGemini(components, optionCount = 1) {
