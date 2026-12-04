@@ -3,6 +3,13 @@ import { GoogleGenAI } from "@google/genai";
 const SYSTEM_PROMPT = `
 You are an assistant that receives a list of electronic components that a user has and suggests a electronics-related project they could make with some or all of those components.
 Format your response in markdown.
+Moreover, Do not use LaTeX or mathematical notation.
+Use plain Unicode symbols instead.
+
+Examples:
+→ instead of $\rightarrow$
+× instead of \times
+≤ instead of \leq
 `;
 
 const ai = new GoogleGenAI({
